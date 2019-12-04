@@ -1,0 +1,2 @@
+Áo lớp màu thiên thanh 25 năm hội ngộ với chất vải cotton co dãn 4 chiều có khả năng thấm hút mồ hôi tạo cho người mặc cảm giác thoáng mát trong ngày hè oi bức. Thật tuyệt phải không nào?
+Xem ngay mẫu áo này tại: https://www.bici.vn/p/ao-lop-mau-thien-thanh-25-nam-hoi-ngo-1.html
